@@ -1,0 +1,6 @@
+﻿name,start,end,trl,limit,growth,cagr,share,gap
+AI-RAN / NDT,850,12800,7.8,"Consumo de GPU, explicabilidad y orquestación de capa física.",1405.88,72.01,35.75,1.2
+ISAC,650,8800,6.8,Interferencia radar-comunicación y compromiso resolución/throughput.,1253.85,68.39,24.58,2.2
+RIS,420,6900,6.0,Estimación de canal y control interoperable.,1542.86,75.03,19.27,3.0
+Sub-THz,280,3900,5.1,"Pérdidas de propagación, absorción y eficiencia de amplificadores.",1292.86,69.35,10.89,3.9
+QKD,310,3400,6.5,Atenuación en fibra y costo de detectores fotónicos.,996.77,61.44,9.5,2.5
