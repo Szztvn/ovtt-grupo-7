@@ -1,0 +1,12 @@
+﻿semana,herramienta,tarea_especifica,alcance_del_uso,validacion_documentada,evidencia,estado
+3,NotebookLM,Síntesis y validación de hallazgos de patentes LiFi,Análisis de las patentes adjuntas,El boletín declara uso para validación y síntesis; completar verificación humana,"Documento semana 3, sección 4",Registro parcial
+8,NotebookLM,Síntesis de literatura y marco normativo,Procesamiento y sistematización de fuentes de OSIPTEL y MTC,Completar validación específica,"Documento semana 8, sección 13",Registro parcial
+8,Claude,Apoyo en estructuración del caso práctico,Soporte analítico y metodológico,Completar validación específica,"Documento semana 8, sección 13",Registro parcial
+9,Claude,"Investigación, contraste y redacción",Coanalista,El equipo declara obligación de auditar resultados y citas; completar evidencias,"Documento semana 9, declaración de IA",Registro parcial
+11,Claude / NotebookLM,Evaluación de niveles TRL,"Contraste de IoT, LiFi, LEO y tecnologías IA",Auditoría del equipo de clasificación TRL,"Documento semana 11, prompt y auditoría",Registro parcial
+13,NotebookLM,Análisis de entregables OVTT y normativa OSIPTEL/MTC,Síntesis y extracción de datos,Verificación de citas en fuentes originales,"Documento semana 13, declaración de IA",Documentado
+13,Claude,Integración de dos borradores y contraste de cifras,"Estructura, redacción y control de extensión",Revisión crítica y ajuste por el equipo,"Documento semana 13, declaración de IA",Documentado
+14,NotebookLM,Síntesis documental de antecedentes y normativa,"Extracción comparativa de hallazgos S6, S8, S11 y S13 y documentos MTC/OSIPTEL",Verificación directa contra resoluciones vigentes y archivos originales,"Semana 14, Anexo D, tabla D1",Documentado
+14,Claude,Estructuración preliminar de antecedentes,Organización de argumentos y coherencia narrativa de S8 y S13,Revisión crítica y depuración técnica de los integrantes,"Semana 14, Anexo D, tabla D1",Documentado
+14,ChatGPT / Codex,"Búsqueda guiada, normas técnicas y revisión integral","Documentación regulatoria, fichas y consistencia del diseño y APA 7","Auditoría manual de enlaces oficiales, contraste de supuestos y verificación aritmética","Semana 14, Anexo D, tablas D1–D2",Documentado
+14,Python y Matplotlib (apoyo computacional),Modelamiento cuantitativo y graficación,"Cálculo de tráfico, autonomía, CAPEX/OPEX, VAN, TIR y sensibilidades","Comprobación independiente de fórmulas, unidades y consistencia entre tablas y figuras","Semana 14, Anexo D, tabla D1",Documentado
