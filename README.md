@@ -1,27 +1,29 @@
-# Portafolio OVTT — Grupo 7 / UNMSM
+# Portafolio OVTT — Grupo 7
 
-Sitio estático preparado para GitHub Pages, sin dependencias ni instalación de paquetes.
+Universidad Nacional Mayor de San Marcos — Facultad de Ingeniería Electrónica y Eléctrica  
+Escuela Profesional de Ingeniería de Telecomunicaciones  
+Servicios e Innovación en Telecomunicaciones, 2026
 
-## Revisar localmente
-Descomprime el archivo. Abre `index.html` en un navegador; los filtros, gráficos y PDF funcionan localmente.
+[Ver portafolio digital](https://szztvn.github.io/ovtt-grupo-7/)
 
-## Publicar en GitHub Pages
-1. En GitHub, crea un repositorio nuevo, por ejemplo `ovtt-grupo-7`. Revisa antes qué documentos y datos de tu equipo están autorizados para publicación pública.
-2. Copia **el contenido interior** de la carpeta del sitio (index.html, styles.css, app.js, datos.js, documentos/, datos/, .nojekyll y README.md) a la raíz de la rama main. GitHub permite subir archivos desde Add file → Upload files. Si no se conservan carpetas, usa GitHub Desktop o git.
-3. Settings → Pages → Source: Deploy from a branch → main → /(root) → Save.
-4. Espera la publicación y abre la URL que aparece en Pages. Si no funciona, comprueba que index.html esté en la raíz.
-5. Antes de presentar, prueba el enlace desde una ventana privada, cada PDF y ambos filtros del dashboard.
+Este repositorio reúne los trabajos desarrollados durante el curso y el proyecto integrador **PIRA-CONECTA**, una propuesta de conectividad rural para el distrito de Pira, Áncash, con horizonte al 2030. El proyecto plantea una red compartida con acceso LTE, transporte satelital LEO y energía solar. Se recomienda validar un sitio piloto antes de considerar la ampliación a tres poblados.
 
-Guía oficial: https://docs.github.com/es/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+## Contenido
 
-## Completar antes de entregar
-- Añade el PDF del informe final en documentos/ con el nombre informe-final.pdf. Las semanas 13 y 14 ya están incorporadas.
-- Cambia `ready:false` por `ready:true` en los elementos correspondientes de app.js. Actualiza el texto de la sección de proyecto con el título, objetivo, arquitectura y resultados reales. Quita el aviso de documentación pendiente una vez completado.
-- Completa el registro parcial datos/bitacora-ia.csv según el uso real de IA; añade la declaración de uso de IA sin firmas personales al sitio (la versión firmada va en la entrega privada).
-- Si el docente exige explícitamente Power BI, Tableau o Looker Studio, importa datos/patentes-trl.csv en esa herramienta y vincula o incrusta el dashboard. El sitio incluye ya una visualización interactiva propia; no equivale a haber publicado un informe de esas plataformas.
-- Los datos de patentes y TRL se transcribieron de las tablas de semana 12, páginas 161–162 del consolidado. Se recalculó CAGR y cuota a partir de los valores de 2021 y 2026. No inventamos los valores intermedios; incorpora el dataset original de 30 registros si lo tienes.
-- Las copias PDF provienen de los 14 documentos individuales entregados por el equipo (semana 2: 2(1).pdf; semana 14: ENTREGABLE14-GRUPO7.pdf). Las copias de publicación son idénticas a los originales salvo la omisión textual de los códigos estudiantiles donde aparecen; se han comprobado todas las imágenes y sus posiciones. Conserva originales privados. Revisa los PDF y obtén consentimiento de los integrantes para publicar sus nombres/documentos. GitHub Pages normalmente es público: no subas firmas, datos personales sensibles ni credenciales.
-- Mantén la rúbrica de autoevaluación y las firmas en el informe privado.
+- Semanas 1 a 12: plan de vigilancia, boletines tecnológicos, fichas comparativas, patentes, alertas, roadmap, matriz TRL y dashboard.
+- [Semana 13 — Avance 1](documentos/semana-13.pdf): problema y oportunidad.
+- [Semana 14 — Avance 2](documentos/semana-14.pdf): solución y viabilidad.
+- [Semana 15 — Informe final](documentos/informe-final.pdf).
+- [Semana 16 — Sustentación](documentos/semana-16.pdf).
 
-## Archivos
-`index.html`: estructura del sitio; `styles.css`: estilos; `datos.js`: índice y datos; `app.js`: interacciones; `documentos/`: evidencias; `datos/`: CSV de tendencias y registro parcial de bitácora.
+El dashboard presenta los datos de patentes y madurez tecnológica del entregable de la semana 12. Los resultados técnicos y económicos de PIRA-CONECTA corresponden a un estudio de prefactibilidad.
+
+## Integrantes
+
+- Berrocal Casanca, Esau Andree
+- Cerron Melgar, Kevin
+- Laura Ñingles, Steven Anderson
+- Quispe Barrientos, Efrain Manuel
+- Tucto Apcho, Gerson Moises
+
+**Docente:** Mg. Jesús Otto Villanueva Napurí
